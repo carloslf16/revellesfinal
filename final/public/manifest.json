@@ -1,0 +1,21 @@
+{
+  "name": "Rafael Revelles Abogados - Reclamación IRPH",
+  "short_name": "IRPH Revelles",
+  "description": "Despacho de abogados especializado en reclamaciones IRPH en Granada",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#C5A447",
+  "icons": [
+    {
+      "src": "/assets/logo/Logo-Rafa-Revelles.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "/assets/logo/Logo-Rafa-Revelles.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
